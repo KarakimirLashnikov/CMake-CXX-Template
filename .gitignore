@@ -1,0 +1,44 @@
+# Build directories
+build/
+out/
+bin/
+lib/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.vcxproj*
+*.sln
+*.slnx
+*.filters
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Compiled files
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# vcpkg
+vcpkg/
+installed/
+downloads/
+packages/
+buildtrees/
+
+# OS files
+.DS_Store
+Thumbs.db
